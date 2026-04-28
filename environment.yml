@@ -1,0 +1,17 @@
+name: hazard_desurv
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.3
+  - setuptools==69.5.1
+  - pip
+  - pip:
+    - torch==2.1.2
+    - pytorch-lightning==2.2.1
+    - numpy==1.26.4
+    - scipy==1.12.0
+    - pandas==2.2.1
+    - numba==0.58.1
+    - matplotlib==3.8.3

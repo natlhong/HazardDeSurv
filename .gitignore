@@ -1,0 +1,10 @@
+# Exclude all RData, Rhistory, RDS, Rmd
+**/*.RData
+**/*.Rhistory
+**/*.rds
+**/*.Rmd
+
+# Exclude all pycache and ipynb checkpoints
+**/*_pycache_
+**/__pycache__/
+**/*.ipynb_checkpoints/
